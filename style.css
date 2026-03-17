@@ -1,0 +1,57 @@
+ * {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-image: linear-gradient(to right, rgb(73, 73, 161), rgb(44, 44, 214), rgb(91, 91, 166));
+}
+
+.container {
+    margin-top: 7rem;
+    background-image: linear-gradient(to right, rgb(96, 96, 149), rgb(40, 40, 152));
+    text-align: center;
+    padding-bottom: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 7px;
+}
+
+h1 {
+    padding-top: 20px;
+    color: whitesmoke;
+}
+
+form {
+    padding: 10px;
+}
+
+input {
+    padding: 10px;
+    margin-right: 0;
+    border: 1px solid black;
+    border-radius: 7px 0px 0px 7px;
+}
+
+
+button {
+    padding: 10.5px;
+    margin-left: -6px;
+    background-color: red;
+    color: azure;
+    border: none;
+    border-radius: 0px 7px 7px 0px;
+}
+
+button:hover {
+    background-color: rgb(200, 44, 44);
+}
+
+.toDos {
+    margin-top: 10px;
+    color: whitesmoke;
+}
+
+.paragraph-style {
+    cursor: pointer;
+    font-weight: bold;
+} 

@@ -1,0 +1,16 @@
+{
+    "name": "john doe",
+    "age": 30,
+    "email": "",
+    "children": [
+        {
+            "name": "ada doe",
+            "age": 5
+        },
+        {
+            "name": "bob doe",
+            "age": 3
+        }
+    ]
+
+}
